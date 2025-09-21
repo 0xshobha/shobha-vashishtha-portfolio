@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster"
 import { ThemeProvider } from '@/components/theme-provider';
 
 export const metadata: Metadata = {
-  title: 'CodeFolio | Shobha Vashishtha',
+  title: 'Shobha Vashishtha | Portfolio',
   description: 'A professional portfolio for Shobha Vashishtha, showcasing skills in programming, AI/ML, and video editing.',
 };
 

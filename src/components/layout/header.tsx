@@ -59,7 +59,7 @@ export default function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <a href="#home" onClick={(e) => handleLinkClick(e, '#home')} className="flex items-center gap-2">
           <Code className="h-8 w-8 text-primary" />
-          <span className="text-xl font-bold">CodeFolio</span>
+          <span className="text-xl font-bold">Shobha Vashishtha</span>
         </a>
 
         <div className="flex items-center gap-4">
@@ -90,7 +90,7 @@ export default function Header() {
                 <div className="flex flex-col space-y-6 pt-10">
                   <a href="#home" onClick={(e) => handleLinkClick(e, '#home')} className="flex items-center gap-2 self-start">
                     <Code className="h-8 w-8 text-primary" />
-                    <span className="text-xl font-bold">CodeFolio</span>
+                    <span className="text-xl font-bold">Shobha Vashishtha</span>
                   </a>
                   {navItems.map(item => (
                     <a
