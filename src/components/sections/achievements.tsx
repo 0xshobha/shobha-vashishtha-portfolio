@@ -6,27 +6,27 @@ import { Card, CardDescription, CardHeader, CardTitle } from '../ui/card';
 const achievements = [
   {
     icon: <Trophy className="h-6 w-6 text-primary" />,
-    date: 'March 2023',
-    title: 'Hackathon Winner',
-    description: 'First place at the Inter-University CodeFest for our project on sustainable tech solutions.',
+    date: 'Ongoing',
+    title: 'Machine Learning',
+    description: 'Currently learning and experimenting with various machine learning algorithms and techniques.',
   },
   {
     icon: <Award className="h-6 w-6 text-primary" />,
-    date: 'December 2022',
-    title: 'AI/ML Certification',
-    description: 'Completed a certified course on Advanced Machine Learning from a renowned online platform.',
+    date: 'Class 11',
+    title: 'CBSE Board Student',
+    description: 'Pursuing my higher secondary education with a focus on science and technology.',
   },
   {
     icon: <BookOpen className="h-6 w-6 text-primary" />,
-    date: 'May 2022',
-    title: 'Top Academic Performer',
-    description: "Awarded the Dean's List for outstanding academic performance in the B.Tech program.",
+    date: 'Continuous',
+    title: 'Content Creator',
+    description: 'Actively creating content through graphic design, video editing, and writing.',
   },
   {
     icon: <Code className="h-6 w-6 text-primary" />,
-    date: 'January 2022',
-    title: 'Open Source Contributor',
-    description: 'Successfully merged a significant pull request to a popular open-source web framework.',
+    date: 'Personal Projects',
+    title: 'Developer',
+    description: 'Building projects with HTML, CSS, JavaScript, and Python to solve real-world problems.',
   },
 ];
 
@@ -34,8 +34,8 @@ export default function AchievementsSection() {
   return (
     <Section id="achievements" className="bg-background">
       <div className="text-center">
-        <SectionTitle>Achievements</SectionTitle>
-        <SectionSubtitle>A timeline of my academic milestones, hackathon wins, and other accomplishments.</SectionSubtitle>
+        <SectionTitle>My Journey</SectionTitle>
+        <SectionSubtitle>A timeline of my learning, projects, and accomplishments.</SectionSubtitle>
       </div>
       <div className="relative mt-12 max-w-4xl mx-auto">
         <div className="absolute left-0 md:left-1/2 top-0 h-full w-0.5 -translate-x-1/2 bg-border"></div>

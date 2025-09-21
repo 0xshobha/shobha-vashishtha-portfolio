@@ -17,10 +17,10 @@ export default function HeroSection() {
       <div className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 md:grid-cols-2 md:gap-16 md:px-6">
         <div className="flex flex-col items-center text-center md:items-start md:text-left">
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-            Hi, I'm <span className="text-primary">[Your Name]</span>
+            Hi, I'm <span className="text-primary">Shobha Vashishtha</span>
           </h1>
           <p className="mt-4 max-w-lg text-lg text-muted-foreground md:text-xl">
-            A B.Tech student from Thathoi, UP, passionate about programming, AI/ML, and creating visually compelling video content. Welcome to my digital space.
+            A Class 11 student passionate about graphic design, video editing, content writing, programming, and machine learning. Welcome to my digital space.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <Button asChild size="lg">

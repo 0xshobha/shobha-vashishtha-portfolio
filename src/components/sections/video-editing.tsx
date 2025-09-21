@@ -9,17 +9,17 @@ import { PlayCircle } from 'lucide-react';
 import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog';
 
 const videos = [
-  { id: 'video-1', title: 'Corporate Promo', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
-  { id: 'video-2', title: 'Short Film Scene', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
-  { id: 'video-3', title: 'Motion Graphics Reel', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id: 'video-1', title: 'Creative Short Edit', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id: 'video-2', title: 'Content Piece', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+  { id: 'video-3', title: 'Graphic Design Showcase', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
 ];
 
 export default function VideoEditingSection() {
   return (
     <Section id="video-editing" className="bg-secondary/50">
       <div className="text-center">
-        <SectionTitle>Video Editing</SectionTitle>
-        <SectionSubtitle>A collection of my video editing work, from corporate videos to creative short films.</SectionSubtitle>
+        <SectionTitle>Video & Motion</SectionTitle>
+        <SectionSubtitle>A collection of my video editing work, created with tools like Clipchamp.</SectionSubtitle>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
         {videos.map((video) => {

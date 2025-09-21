@@ -40,12 +40,12 @@ export default function StyleRecommenderSection() {
             <form action={formAction} className="space-y-4">
               <div className="space-y-2">
                 <Label htmlFor="projects">Your Projects</Label>
-                <Textarea id="projects" name="projects" placeholder="e.g., I built a social media app with React and a machine learning model to predict stock prices..." rows={5} />
+                <Textarea id="projects" name="projects" placeholder="e.g., I have designed graphics with Canva and created Python scripts for automation..." rows={5} />
                 {state?.errors?.projects && <p className="text-sm font-medium text-destructive">{state.errors.projects[0]}</p>}
               </div>
               <div className="space-y-2">
-                <Label htmlFor="achievements">Your Achievements</Label>
-                <Textarea id="achievements" name="achievements" placeholder="e.g., Won a national hackathon, published a research paper on AI ethics, certified in cloud computing..." rows={5} />
+                <Label htmlFor="achievements">Your Skills & Learning</Label>
+                <Textarea id="achievements" name="achievements" placeholder="e.g., I know video editing, content writing, HTML, CSS, JS, and I am currently learning Machine Learning..." rows={5} />
                 {state?.errors?.achievements && <p className="text-sm font-medium text-destructive">{state.errors.achievements[0]}</p>}
               </div>
               <SubmitButton>Generate Style</SubmitButton>

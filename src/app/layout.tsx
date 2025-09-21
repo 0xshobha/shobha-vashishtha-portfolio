@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'CodeFolio | [Your Name]',
-  description: 'A modern and professional portfolio for a B.Tech student.',
+  title: 'CodeFolio | Shobha Vashishtha',
+  description: 'A professional portfolio for Shobha Vashishtha, showcasing skills in programming, AI/ML, and video editing.',
 };
 
 export default function RootLayout({

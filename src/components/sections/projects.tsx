@@ -10,22 +10,22 @@ import Link from 'next/link';
 const projects = [
   {
     id: 'project-1',
-    title: 'Web Dev Project',
-    description: 'A full-stack web application built with modern technologies to solve a real-world problem. Features a clean UI and robust backend.',
+    title: 'Graphic Design',
+    description: 'A collection of my design work, showcasing my skills in creating visually appealing graphics using tools like Canva.',
     githubUrl: '#',
     liveUrl: '#'
   },
   {
     id: 'project-2',
-    title: 'AI/ML Experiment',
-    description: 'An exploration into machine learning models for image recognition. Trained and tested on a custom dataset.',
+    title: 'Python Scripts',
+    description: 'A variety of Python scripts for automation and data processing, developed in Jupyter and Kaggle notebooks.',
     githubUrl: '#',
     liveUrl: '#'
   },
   {
     id: 'project-3',
-    title: 'Python Automation Script',
-    description: 'A script to automate a repetitive data entry task, saving hours of manual work. Includes error handling and logging.',
+    title: 'Web Development',
+    description: 'Front-end projects built using HTML, CSS, and JavaScript, showcasing my understanding of web technologies.',
     githubUrl: '#',
     liveUrl: '#'
   },
@@ -36,7 +36,7 @@ export default function ProjectsSection() {
     <Section id="projects" className="bg-background">
       <div className="text-center">
         <SectionTitle>Projects</SectionTitle>
-        <SectionSubtitle>Here are some of the projects I've worked on, showcasing my skills in web development and AI/ML.</SectionSubtitle>
+        <SectionSubtitle>Here are some of the projects I've worked on, showcasing my skills in design, scripting, and web development.</SectionSubtitle>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => {

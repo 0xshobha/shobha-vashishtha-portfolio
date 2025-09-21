@@ -58,7 +58,7 @@ export default function ContactSection() {
             </div>
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
-              <Input id="email" name="email" type="email" placeholder="your.email@example.com" required />
+              <Input id="email" name="email" type="email" placeholder="Your Email" defaultValue="shobhavash09@gmail.com" required />
               {state.errors?.email && <p className="text-sm font-medium text-destructive">{state.errors.email[0]}</p>}
             </div>
             <div className="space-y-2">
