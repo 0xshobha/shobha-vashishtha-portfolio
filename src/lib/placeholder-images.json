@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile-photo",
+      "description": "Profile photo of the student",
+      "imageUrl": "https://picsum.photos/seed/profile/400/400",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "about-photo",
+      "description": "A more casual photo for the about section",
+      "imageUrl": "https://picsum.photos/seed/about/600/800",
+      "imageHint": "person coding"
+    },
+    {
+      "id": "project-1",
+      "description": "Placeholder for first project",
+      "imageUrl": "https://picsum.photos/seed/project1/600/400",
+      "imageHint": "web application"
+    },
+    {
+      "id": "project-2",
+      "description": "Placeholder for second project",
+      "imageUrl": "https://picsum.photos/seed/project2/600/400",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-3",
+      "description": "Placeholder for third project",
+      "imageUrl": "https://picsum.photos/seed/project3/600/400",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "video-1",
+      "description": "Placeholder for first video",
+      "imageUrl": "https://picsum.photos/seed/video1/600/400",
+      "imageHint": "abstract animation"
+    },
+    {
+      "id": "video-2",
+      "description": "Placeholder for second video",
+      "imageUrl": "https://picsum.photos/seed/video2/600/400",
+      "imageHint": "corporate promo"
+    },
+    {
+      "id": "video-3",
+      "description": "Placeholder for third video",
+      "imageUrl": "https://picsum.photos/seed/video3/600/400",
+      "imageHint": "short film"
+    }
+  ]
 }
