@@ -6,7 +6,6 @@ import VideoEditingSection from '@/components/sections/video-editing';
 import AchievementsSection from '@/components/sections/achievements';
 import AboutSection from '@/components/sections/about';
 import StyleRecommenderSection from '@/components/sections/style-recommender';
-import ContactSection from '@/components/sections/contact';
 
 export default function Home() {
   return (
@@ -19,7 +18,6 @@ export default function Home() {
         <AchievementsSection />
         <AboutSection />
         <StyleRecommenderSection />
-        <ContactSection />
       </main>
       <Footer />
     </div>

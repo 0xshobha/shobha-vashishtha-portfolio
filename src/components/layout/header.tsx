@@ -15,7 +15,6 @@ const navItems = [
   { label: 'Achievements', href: '#achievements' },
   { label: 'About', href: '#about' },
   { label: 'Style AI', href: '#style-recommender' },
-  { label: 'Contact', href: '#contact' },
 ];
 
 export default function Header() {

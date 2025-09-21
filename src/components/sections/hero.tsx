@@ -63,9 +63,6 @@ export default function HeroSection() {
             <Button asChild size="lg">
               <a href="#projects" onClick={(e) => handleScrollTo(e, '#projects')}>View My Work</a>
             </Button>
-            <Button asChild variant="outline" size="lg">
-              <a href="#contact" onClick={(e) => handleScrollTo(e, '#contact')}>Contact Me</a>
-            </Button>
           </div>
         </div>
         <div className="relative group mx-auto w-64 h-64 md:w-96 md:h-96">
