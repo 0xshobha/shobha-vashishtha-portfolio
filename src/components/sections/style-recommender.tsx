@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState } from 'react-dom';
+import { useActionState } from 'react';
 import { getStyleRecommendation } from '@/app/actions';
 import { Section } from '@/components/ui/section';
 import { SectionTitle, SectionSubtitle } from '@/components/ui/section-heading';
@@ -16,7 +16,7 @@ const initialState = {
 };
 
 export default function StyleRecommenderSection() {
-  const [state, formAction] = useFormState(getStyleRecommendation, initialState);
+  const [state, formAction] = useActionState(getStyleRecommendation, initialState);
 
   return (
     <Section id="style-recommender" className="bg-background">
