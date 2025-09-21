@@ -10,7 +10,7 @@ export default function Footer() {
           <Link href="#" aria-label="Twitter">
             <Twitter className="h-5 w-5 text-muted-foreground transition-colors hover:text-primary" />
           </Link>
-          <Link href="#" aria-label="GitHub">
+          <Link href="https://github.com/0xshobha" aria-label="GitHub">
             <Github className="h-5 w-5 text-muted-foreground transition-colors hover:text-primary" />
           </Link>
           <Link href="#" aria-label="LinkedIn">
