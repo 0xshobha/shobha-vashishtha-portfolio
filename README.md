@@ -1,5 +1,3 @@
-# Firebase Studio
+# Shobha Vashishtha's Portfolio
 
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+This is my personal portfolio website, created with Firebase Studio.
